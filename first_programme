@@ -1,0 +1,19 @@
+
+# hello_world.py — My First Python Program
+# Author: Your Name
+# Date: 2025
+
+
+# Print a welcome message
+print("Hello, World!")
+print("Welcome to Python Programming!")
+
+
+# Let's do some basic math
+apples = 5
+oranges = 3
+total_fruits = apples + oranges
+
+
+print("I have", total_fruits, "fruits in total.")
+
